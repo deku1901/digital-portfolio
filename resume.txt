@@ -1,0 +1,129 @@
+Jayesh Bhikan Shimpi
+Email: jayeshshimpi1901@gmail.com | Phone: +91 8390615221
+GitHub: github.com/deku1901 | LinkedIn: linkedin.com/in/jayesh-shimpi-59a509287
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+AIML Enthusiast, Competitive Programmer, and Web Developer with strong passion for
+Data Structures, Algorithms, and Artificial Intelligence. First-year Computer Science
+Engineering student with demonstrated expertise in multiple programming languages and
+web technologies. Finalist in Velora 1.0 Hackathon 2026. Seeking opportunities to
+contribute to impactful projects and continuously expand technical expertise.
+
+================================================================================
+EDUCATION
+================================================================================
+
+First Year - Computer Science Engineering                    2025 - Present
+Specialization: AIML, Data Structures & Algorithms
+Focus Areas: AI/ML development, Competitive Programming, Web Development
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+
+Programming Languages
+  • Python (Advanced)        • C++ (Advanced)         • C (Intermediate)
+  • Rust (Intermediate)
+
+Web Technologies
+  • HTML5 (Advanced)         • CSS3 (Advanced)        • Tailwind CSS (Intermediate)
+  • DOM Manipulation (Intermediate)
+
+Data Science & AI
+  • NumPy (Intermediate)     • Pandas (Intermediate)  • Matplotlib (Intermediate)
+  • Claude AI (Beginner)
+
+Tools & Platforms
+  • Git & GitHub (Advanced)  • Linux (Advanced)       • Bash Scripting (Intermediate)
+  • MySQL (Intermediate)     • Docker (Beginner)      • VS Code
+
+================================================================================
+KEY ACHIEVEMENTS
+================================================================================
+
+✓ Velora 1.0 Hackathon Finalist                                        2026
+  Competed among top developers and innovators in regional hackathon
+
+✓ 500+ GitHub Contributions                                      Annual
+  Active open source contributor with consistent development activity
+
+✓ 15+ Active Repositories                                      2024 - Present
+  Maintained public repositories with 50+ stars received
+
+✓ 100+ DSA Solutions                                            2024 - Present
+  Optimized algorithmic solutions covering arrays, graphs, DP, and more
+
+✓ 200+ Competitive Programming Problems Solved                  2024 - Present
+  LeetCode, HackerRank, and other competitive programming platforms
+
+================================================================================
+PROJECTS
+================================================================================
+
+AI-Powered Chat Application
+  • Real-time messaging with WebSocket protocol
+  • Claude AI integration for intelligent responses
+  • User authentication and session management
+  • Technologies: Python, WebSocket, Claude AI, JSON
+
+Data Analysis & Visualization Dashboard
+  • Interactive data visualization with multiple chart types
+  • Advanced statistical analysis capabilities
+  • CSV/Excel file upload and processing
+  • Technologies: Python, Pandas, Matplotlib, NumPy, Plotly
+
+Competitive Programming Solutions Repository
+  • 100+ optimized algorithm implementations
+  • Time and space complexity analysis
+  • LeetCode and HackerRank problem solutions
+  • Technologies: C++, Python, Data Structures, Algorithms
+
+AR/VR Interactive Experience Platform
+  • 3D scene rendering and spatial computing
+  • AR marker detection and VR headset compatibility
+  • Real-time physics simulation
+  • Technologies: Three.js, WebXR, JavaScript, Babylon.js
+
+Educational Web Learning Platform
+  • Interactive code editor with live compilation
+  • Video lesson integration and progress tracking
+  • Gamification with badges and leaderboards
+  • Technologies: React, Node.js, MongoDB, Tailwind CSS
+
+================================================================================
+INTERESTS & HOBBIES
+================================================================================
+
+• Competitive Programming - Solving complex algorithmic problems
+• Data Structures & Algorithms - Mastering core DSA concepts
+• Artificial Intelligence - Exploring AI/ML applications
+• AR/VR Development - Creating immersive experiences
+• Web Development - Building responsive web applications
+• Continuous Learning - Always exploring new technologies
+
+================================================================================
+AVAILABILITY
+================================================================================
+
+Working Hours: Monday - Friday, 9:00 AM - 6:00 PM IST
+Response Time: Usually within 24 hours
+Open to: Collaboration, Freelance Projects, Mentorship, Full-time Opportunities
+
+================================================================================
+CERTIFICATIONS & TRAINING
+================================================================================
+
+• Competitive Programming Fundamentals
+• Data Structures & Algorithms Mastery
+• Web Development Essentials
+• AI/ML Basics
+
+================================================================================
+
+Note: This is a text-based resume. For a formatted PDF version, visit my portfolio:
+https://your-portfolio-url.com
+
+Generated: April 28, 2026
